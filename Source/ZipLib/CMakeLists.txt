@@ -95,3 +95,5 @@ target_link_libraries(ZipLib
         lzma
         zlib
 )
+
+target_precompile_headers(ZipLib PRIVATE pch.h)

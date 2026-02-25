@@ -20,6 +20,9 @@ target_include_directories(bzip2
     PUBLIC
         .
 )
+
+target_precompile_headers(bzip2 PRIVATE pch.h)
+
 set_target_properties(bzip2
     PROPERTIES
         FOLDER "External libraries"

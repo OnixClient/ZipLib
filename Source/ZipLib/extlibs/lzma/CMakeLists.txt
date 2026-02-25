@@ -153,6 +153,9 @@ target_include_directories(lzma
     PUBLIC
         ${include_dir}
 )
+
+target_precompile_headers(lzma PRIVATE pch.h)
+
 set_target_properties(lzma
     PROPERTIES
         FOLDER "External libraries"
