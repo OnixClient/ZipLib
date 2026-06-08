@@ -89,11 +89,12 @@ target_include_directories(ZipLib
     PUBLIC
         .
 )
+find_package(ZLIB REQUIRED)
 target_link_libraries(ZipLib
     PRIVATE
         bzip2
         lzma
-        zlib
+        ZLIB::ZLIB
 )
 
 target_precompile_headers(ZipLib PRIVATE pch.h)
